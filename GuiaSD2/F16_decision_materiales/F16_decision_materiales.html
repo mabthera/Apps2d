@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>F16 · Elegimos la carcasa</title><style>
+@page{size:A4 portrait;margin:0}*{box-sizing:border-box}body{margin:0;background:#e9edf1;color:#172033;font:10pt/1.25 Arial,Helvetica,sans-serif}.toolbar{position:sticky;top:0;background:#17324d;text-align:center;padding:9px;z-index:2;color:#fff}.toolbar button{background:#176b87;color:white;border:0;border-radius:4px;padding:8px 15px;font-weight:bold;cursor:pointer}.page{width:210mm;height:297mm;margin:14px auto;padding:9mm 11mm 13mm;background:#fff;box-shadow:0 6px 22px #17203324;overflow:hidden;position:relative;break-after:page}.page:last-child{break-after:auto}.head{height:9mm;border-bottom:1.5px solid #17324d;display:flex;justify-content:space-between;align-items:center;color:#075985;font-size:9pt;font-weight:bold;letter-spacing:.04em}h1{font-size:18pt;line-height:1.08;margin:3mm 0}h2{font-size:12pt;margin:4mm 0 1.5mm;color:#075985}h3{font-size:10pt;margin:2mm 0}p{margin:1.5mm 0}.id{margin:3mm 0}.box{background:#f1f7fa;border-left:3px solid #075985;padding:2.5mm 3mm;margin:2.5mm 0}.note{border:1px solid #aabcc7;padding:2mm 3mm;margin:2mm 0}.small{font-size:8.5pt;color:#44576a}.tbl{width:100%;border-collapse:collapse;margin:2mm 0;font-size:9pt}.tbl th,.tbl td{border:1px solid #9aaeb9;padding:1.5mm 1.8mm;vertical-align:middle}.tbl th{background:#eaf2f6;text-align:center}.tbl td.num{text-align:center;white-space:nowrap}.tbl.fill td{height:8mm}.tbl.options td{height:9mm}.q{margin:3mm 0}.write{height:8mm;border-bottom:1px solid #aab8c1}.write.tall{height:10mm}.checks{line-height:1.7}.footer{position:absolute;bottom:5mm;left:11mm;right:11mm;border-top:1px solid #bdcbd2;padding-top:1mm;color:#526176;font-size:8pt}@media print{html,body{background:#fff}.toolbar{display:none}.page{margin:0;box-shadow:none}}
+
+/* Distribuye cada ficha en su hoja y reserva espacio para escribir. */
+body{font-size:10.5pt;line-height:1.3}
+.page{display:flex;flex-direction:column;justify-content:space-between;padding-bottom:17mm}
+.page> :not(.footer){flex-shrink:0}
+.tbl{font-size:9.5pt}
+.page:first-child .tbl td{height:9mm}
+.tbl.fill td{height:9mm}
+.write{height:9.5mm}
+.write.tall{height:11mm}
+.page:nth-child(2) .tbl th:first-child{width:24%}
+.page:nth-child(3) .tbl.fill th:first-child{width:22%}
+.page:nth-child(4) .write{height:8.5mm}
+.page:nth-child(4) .write.tall{height:10mm}
+.page:nth-child(4) .q{margin:2mm 0}
+</style></head><body><div class="toolbar">F16 · Elegimos la carcasa <button onclick="window.print()">Imprimir / guardar como PDF</button></div><main>
+<section class="page"><div class="head"><span>CIMATEX · CIENCIAS APLICADAS II · SDA 02</span><span>F16 · 1/4</span></div><h1>¿Qué material elegimos para la carcasa?</h1><div class="id">Nombre: __________________________________ Grupo: __________ Fecha: __________</div>
+<div class="box"><b>El encargo de CIMATEX.</b> La linterna necesita una carcasa que mantenga su forma y proteja sus componentes frente a golpes. El equipo ha resumido los resultados de flexión y Charpy. Tu misión es usar esos datos para recomendar un material o una combinación.</div>
+<h2>1 · Leo las condiciones de la decisión</h2><p>Para esta selección, el equipo de diseño fija tres objetivos:</p><p><b>Parte rígida:</b> carga media en flexión de <b>al menos 4,0 kg</b> antes de alcanzar el criterio de parada. <b>Protección frente al golpe:</b> energía media Charpy de <b>al menos 25 J</b>. <b>Presupuesto:</b> como máximo <b>8,00 €</b> en materiales por linterna.</p>
+<div class="note"><b>Si usas dos materiales:</b> el del cuerpo debe alcanzar el objetivo de flexión; el de los protectores, el de impacto. Las piezas se han estudiado por separado: después habrá que probar la carcasa montada y sus uniones.</div>
+<h2>2 · Consulto los resultados</h2><p>En cada ensayo se compararon los materiales con las mismas condiciones y se estudiaron 25 probetas por material. Las medias y desviaciones ya están calculadas. Son datos preparados para esta actividad.</p>
+<table class="tbl"><thead><tr><th>Material</th><th>Flexión<br>media (kg)</th><th>Flexión<br>desviación media (kg)</th><th>Charpy<br>media (J)</th><th>Charpy<br>desviación media (J)</th></tr></thead><tbody>
+<tr><td>Aluminio</td><td class="num">14,0</td><td class="num">0,5</td><td class="num">16</td><td class="num">1,2</td></tr>
+<tr><td>Acero</td><td class="num">25,0</td><td class="num">0,5</td><td class="num">22</td><td class="num">0,8</td></tr>
+<tr><td>Caucho</td><td class="num">0,2</td><td class="num">0,1</td><td class="num">32</td><td class="num">2,5</td></tr>
+<tr><td>Polietileno de alta densidad (PEAD)</td><td class="num">2,0</td><td class="num">0,2</td><td class="num">13</td><td class="num">1,5</td></tr>
+<tr><td>Vidrio templado</td><td class="num">12,0</td><td class="num">1,0</td><td class="num">4</td><td class="num">1,5</td></tr>
+<tr><td>Policarbonato</td><td class="num">4,5</td><td class="num">0,2</td><td class="num">27</td><td class="num">1,0</td></tr>
+<tr><td>ABS</td><td class="num">4,1</td><td class="num">0,3</td><td class="num">20</td><td class="num">1,4</td></tr></tbody></table>
+<div class="box"><b>Claves de lectura.</b> En flexión, más carga al criterio indica mejor resultado en esta prueba. En Charpy, más energía absorbida indica mejor resultado en esta prueba. Una desviación media menor indica resultados más agrupados, no ausencia de fallos.</div>
+<div class="footer">F16 · Lee el encargo y consulta los datos · 1/4</div></section>
+<section class="page"><div class="head"><span>CIMATEX · CIENCIAS APLICADAS II · SDA 02</span><span>F16 · 2/4</span></div><h1>Primero separo los candidatos</h1><p>Vuelve a la tabla de la página 1. No necesitas calcular medias: compara cada número con los objetivos de CIMATEX.</p>
+<h2>3 · Compruebo cada material</h2><p>Escribe <b>SÍ</b> si alcanza el objetivo indicado y <b>NO</b> si no lo alcanza. Recuerda: «al menos» incluye el valor del objetivo.</p>
+<table class="tbl fill"><thead><tr><th>Material</th><th>¿Flexión de al menos 4,0 kg?</th><th>¿Charpy de al menos 25 J?</th><th>¿Cumple ambos objetivos por sí solo?</th></tr></thead><tbody><tr><td>Aluminio</td><td></td><td></td><td></td></tr><tr><td>Acero</td><td></td><td></td><td></td></tr><tr><td>Caucho</td><td></td><td></td><td></td></tr><tr><td>PEAD</td><td></td><td></td><td></td></tr><tr><td>Vidrio templado</td><td></td><td></td><td></td></tr><tr><td>Policarbonato</td><td></td><td></td><td></td></tr><tr><td>ABS</td><td></td><td></td><td></td></tr></tbody></table>
+<h2>4 · Interpreto antes de elegir</h2><div class="q"><b>a.</b> ¿Qué material tiene la mayor carga media en flexión? Escribe el dato y la unidad. ¿Alcanza también el objetivo de Charpy?<div class="write"></div><div class="write"></div></div>
+<div class="q"><b>b.</b> El caucho tiene la mayor energía media Charpy. ¿Por qué no lo elegirías para hacer toda la carcasa? Cita su dato de flexión.<div class="write"></div><div class="write"></div></div>
+<div class="q"><b>c.</b> En Charpy, compara las desviaciones medias del acero y del policarbonato. ¿En cuál estuvieron más agrupados los resultados? Cita ambos datos.<div class="write"></div><div class="write"></div></div>
+<div class="q"><b>d.</b> ¿Qué dato del vidrio te hace dudar de su uso frente a golpes? Escríbelo con su unidad.<div class="write"></div></div>
+<div class="footer">F16 · Compara cada material con los objetivos · 2/4</div></section>
+<section class="page"><div class="head"><span>CIMATEX · CIENCIAS APLICADAS II · SDA 02</span><span>F16 · 3/4</span></div><h1>Ahora preparo mi propuesta</h1><p>El equipo de diseño ha preparado estos costes para las piezas de una linterna. Estudia las propuestas antes de elegir. En las combinaciones, los protectores se colocan en las esquinas.</p>
+<table class="tbl options"><thead><tr><th>Propuesta</th><th>Cuerpo / carcasa</th><th>Protectores de esquinas</th><th>Coste total</th></tr></thead><tbody><tr><td>A</td><td>ABS</td><td>Sin protectores</td><td class="num">5,00 €</td></tr><tr><td>B</td><td>Policarbonato</td><td>Sin protectores</td><td class="num">7,50 €</td></tr><tr><td>C</td><td>Acero</td><td>Sin protectores</td><td class="num">7,00 €</td></tr><tr><td>D</td><td>ABS</td><td>Caucho</td><td class="num">6,50 €</td></tr><tr><td>E</td><td>Aluminio</td><td>Caucho</td><td class="num">8,00 €</td></tr></tbody></table>
+<h2>5 · Comparo las propuestas</h2><p>Usa tu tabla de la página 2. Marca <b>sí</b> o <b>no</b> según los criterios de selección; «sí» no significa que la linterna terminada ya esté ensayada.</p>
+<table class="tbl fill"><thead><tr><th>Propuesta</th><th>¿El cuerpo alcanza el objetivo de flexión?</th><th>¿El material de protección alcanza el de Charpy?*</th><th>¿Coste ≤ 8,00 €?</th></tr></thead><tbody><tr><td>A · ABS</td><td></td><td></td><td></td></tr><tr><td>B · Policarbonato</td><td></td><td></td><td></td></tr><tr><td>C · Acero</td><td></td><td></td><td></td></tr><tr><td>D · ABS + caucho</td><td></td><td></td><td></td></tr><tr><td>E · Aluminio + caucho</td><td></td><td></td><td></td></tr></tbody></table><p class="small">* Sin protectores, considera el material de toda la carcasa; con protectores, considera el caucho de las esquinas.</p>
+<h2>6 · Decido individualmente</h2><p>Rodea tu propuesta: <b>A &nbsp; B &nbsp; C &nbsp; D &nbsp; E</b> &nbsp;&nbsp; Coste: __________ €</p><p>Material del cuerpo: __________________ &nbsp; Protectores, si los hay: __________________</p>
+<p><b>Mi decisión sobre la parte rígida.</b> Elijo ______________ porque obtuvo ______ kg en flexión; el objetivo es ______ kg.</p>
+<p><b>Mi decisión frente a golpes.</b> Uso ______________ porque obtuvo ______ J en Charpy; el objetivo es ______ J.</p>
+<p><b>Una alternativa que descarto y por qué:</b></p><div class="write"></div><div class="write"></div>
+<div class="footer">F16 · Selecciona una propuesta y cita tus datos · 3/4</div></section>
+<section class="page"><div class="head"><span>CIMATEX · CIENCIAS APLICADAS II · SDA 02</span><span>F16 · 4/4</span></div><h1>Defiendo y contrasto mi decisión</h1><h2>7 · Completo la recomendación para CIMATEX</h2><p>Escribe un breve informe con tu elección, las funciones de los materiales y el coste. Usa al menos un dato de flexión y uno de Charpy; puedes apoyarte en la página 3.</p><div class="write tall"></div><div class="write tall"></div><div class="write tall"></div><div class="write tall"></div>
+<p><b>Antes de fabricar:</b> ¿qué prueba harías con la carcasa montada? Si has elegido una combinación, piensa también en las uniones y en las zonas que no cubren los protectores.</p><div class="write"></div><div class="write"></div>
+<h2>8 · Comparo con otra persona</h2><p>Cuando ambos hayáis terminado la elección individual, comparad vuestras fichas. Cada persona explica su decisión señalando los datos que ha usado.</p><p>Nombre de mi compañero/a: ____________________ &nbsp; Su propuesta: ______ &nbsp; Su coste: ______ €</p>
+<div class="q"><b>a.</b> ¿En qué se parece o diferencia su propuesta de la tuya?<div class="write"></div><div class="write"></div></div>
+<div class="q"><b>b.</b> Escribe un dato que ha usado para justificarla y explica qué apoya ese dato.<div class="write"></div><div class="write"></div></div>
+<div class="q"><b>c.</b> Después de escucharle, ¿mantienes o cambias tu propuesta? ¿Por qué?<div class="write"></div><div class="write"></div></div>
+<h2>9 · Reviso antes de entregar</h2><p class="checks">□ He comparado los siete materiales. &nbsp; □ He usado los objetivos y el coste.<br>□ He citado datos con sus unidades. &nbsp; □ He explicado qué falta comprobar.<br>□ He escuchado otra propuesta y he revisado mi decisión.</p>
+<div class="footer">F16 · Compara decisiones y entrega tu informe · 4/4</div></section></main></body></html>
